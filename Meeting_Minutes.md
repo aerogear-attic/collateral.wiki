@@ -1,35 +1,35 @@
 # Meeting Minutes/Notes
 
-20121030-team-mtg-agenda.md
-20121023-team-mtg-agenda.md
-20121018-team-mtg-agenda.md
-20121016-team-mtg-agenda.md
-20121009-team-mtg-agenda.md
-20121002-team-mtg-adenda.md
-20120925-team-mtg-adenda.md
-20120918-team-mtg-agenda.md
-20120911-team-mtg-agenda.md
-20120904-team-mtg-agenda.md
-20120828-team-mtg-agenda.md
-20120821-team-mtg-agenda.md
-20120814-team-mtg-agenda.md
-20120807-team-mtg-agenda.md
-20120731-team-mtg-agenda.md
-20120724-team-mtg-agenda.md
-20120717-team-mtg-agenda.md
-20120711-team-mtg-agenda.md
-20120703-team-mtg-agenda.md
-20120619-team-mtg-agenda.md
-20120612-team-mtg-agenda.md
-20120605-team-mtg-agenda.md
-20120529-team-mtg-agenda.md
-20120515-team-mtg-agenda.md
-20120508-team-mtg-agenda.md
-20120503-team-mtg-agenda.md
-20120424-team-mtg-agenda.md
-20120417-team-mtg-agenda.md
-20120410-team-mtg-agenda.md
-20120403-team-mtg-agenda.md
-20120327-team-mtg-agenda.md
-20120313-team-mtg-agenda.md
-20120221-team-mtg-agenda.md
+* [Meeting Minutes for 2012-10-30](20121030-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-10-23](20121023-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-10-18](20121018-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-10-16](20121016-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-10-09](20121009-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-10-02](20121002-team-mtg-adenda.md)
+* [Meeting Minutes for 2012-09-25](20120925-team-mtg-adenda.md)
+* [Meeting Minutes for 2012-09-18](20120918-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-09-11](20120911-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-09-04](20120904-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-08-28](20120828-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-08-21](20120821-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-08-14](20120814-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-08-07](20120807-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-07-31](20120731-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-07-24](20120724-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-07-17](20120717-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-07-11](20120711-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-07-03](20120703-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-06-19](20120619-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-06-12](20120612-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-06-05](20120605-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-05-29](20120529-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-05-15](20120515-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-05-08](20120508-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-05-03](20120503-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-04-24](20120424-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-04-17](20120417-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-04-10](20120410-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-04-03](20120403-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-03-27](20120327-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-03-13](20120313-team-mtg-agenda.md)
+* [Meeting Minutes for 2012-02-21](20120221-team-mtg-agenda.md)
