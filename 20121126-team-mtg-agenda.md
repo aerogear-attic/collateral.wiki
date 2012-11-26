@@ -11,3 +11,5 @@
 ## aerogear-js
 - discussions about the automagic metadata
 
+## misc
+- Google Hangout Alternative?
