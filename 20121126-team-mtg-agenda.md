@@ -1,5 +1,5 @@
 ## new team members
-- welcome Sebastian
+- welcome Sébastien
 
 ## releases
 - aerogear-controller
