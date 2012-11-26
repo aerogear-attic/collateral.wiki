@@ -3,7 +3,10 @@
 
 ## releases
 - aerogear-controller
-- aerogear-security
+	- AEROGEAR-645 "Add Query/Paging support on
+RESTful endpoints" (https://gist.github.com/4147473) 
+ 
+- aerogear-security 
 
 ## aerogear-android
 - sort out this config thing for good
