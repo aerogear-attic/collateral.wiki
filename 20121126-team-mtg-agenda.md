@@ -13,6 +13,7 @@ RESTful endpoints" (https://gist.github.com/4147473)
 
 ## aerogear-js
 - discussions about the automagic metadata
+- Start with timed releases on nexus?
 
 ## misc
 - Google Hangout Alternative?
