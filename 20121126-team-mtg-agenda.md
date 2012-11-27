@@ -16,7 +16,7 @@ RESTful endpoints" (https://gist.github.com/4147473)
 - all good :-) (well, CoreData plugin needs to be written)
 
 ## aerogear-js
-- discussions about the automagic metadata
+- discussions about the automagic metadata (https://gist.github.com/4152306)
 - Start with timed releases on nexus?
 
 ## misc
