@@ -3,6 +3,7 @@
 
 ## releases
 - aerogear-controller
+        - RESTful Endpoints (https://gist.github.com/4152794)
 	- AEROGEAR-645 "Add Query/Paging support on
 RESTful endpoints" (https://gist.github.com/4147473) 
  
