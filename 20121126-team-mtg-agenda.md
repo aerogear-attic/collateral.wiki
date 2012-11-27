@@ -31,5 +31,5 @@ On list:
 - Google Hangout Alternative?
 
 ### TODO app (web)
-- discussion about using Jquery Mobile or not.
+- discussion about using JQuery Mobile or not.
 - introduction of AppCache feature ?
