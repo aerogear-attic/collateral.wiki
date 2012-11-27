@@ -12,6 +12,9 @@ RESTful endpoints" (https://gist.github.com/4147473)
 ## aerogear-android
 - sort out this config thing for good
 
+## aerogear-iOS
+- all good :-) (well, CoreData plugin needs to be written)
+
 ## aerogear-js
 - discussions about the automagic metadata
 - Start with timed releases on nexus?
