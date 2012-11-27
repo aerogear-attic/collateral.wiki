@@ -3,6 +3,7 @@
 
 ## releases
 - aerogear-controller  
+    - Released yesterday - http://aerogear-dev.1069024.n5.nabble.com/aerogear-dev-AeroGear-Controller-1-0-0-M1-20121124-SNAPSHOT-is-out-tc927.html
     - AEROGEAR-645 "Add Query/Paging support on
 RESTful endpoints" (https://gist.github.com/4147473) 
     - RESTful endpoints (https://gist.github.com/4152794)
