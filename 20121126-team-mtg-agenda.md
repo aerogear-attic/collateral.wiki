@@ -19,5 +19,9 @@ RESTful endpoints" (https://gist.github.com/4147473)
 ## aerogear-js
 - discussions about the automagic metadata (https://gist.github.com/4152306)
 
+## TODO app (web)
+- discussion about using Jquery Mobile or not.
+- introduction of AppCache feature ?
+
 ## misc
 - Google Hangout Alternative?
