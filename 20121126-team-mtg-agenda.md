@@ -8,6 +8,13 @@ RESTful endpoints" (https://gist.github.com/4147473)
     - RESTful endpoints (https://gist.github.com/4152794)
  
 - aerogear-security 
+	- Relased on Monday - http://aerogear-dev.1069024.n5.nabble.com/aerogear-dev-AeroGear-Security-1-0-0-M1-20121124-SNAPSHOT-is-out-tc928.html
+	- Updated to the latest version from PicketBox yesterday - https://github.com/aerogear/aerogear-security-picketbox/commit/ac026e49cac8bc22361b5e2f35d7579a1960c0a9
+
+On list:
+
+	- aerogear-otp.js: write the same algorithm used for iOS/Android 
+	- OAuth Provider: https://github.com/oauth/oauth-ruby 
 
 ## aerogear-android
 - sort out this config thing for good
