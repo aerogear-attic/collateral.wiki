@@ -25,6 +25,12 @@ Aerogear specific versions
 
 ## Aerogear Forge Plugin
 Brainstorming / What do we want exactly ?
+* Few Jiras opened
+  * https://issues.jboss.org/browse/AEROGEAR-477
+  * https://issues.jboss.org/browse/AEROGEAR-344
+  * https://issues.jboss.org/browse/AEROGEAR-478
+  * https://issues.jboss.org/browse/AEROGEAR-313
+  * https://issues.jboss.org/browse/AEROGEAR-343
 ## Misc
 
 * Summit CFP
