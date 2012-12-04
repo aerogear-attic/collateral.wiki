@@ -11,6 +11,7 @@ Aerogear specific versions
 ## Security
 
 * Tiger team updates
+  * PicketLink roadmap - https://docs.jboss.org/author/display/PLINK/PicketLink3.0-Roadmap
 * abstractj has been preparing his preso to j1
 * OTP meeting on objetive-C - Thursday
 * After j1: Move forward with OAuth2 & bug fixes on aerogear-security
