@@ -21,6 +21,7 @@ Aerogear specific versions
 * Daniel added some REST love on AG Controller 
   * https://github.com/aerogear/aerogear-controller/commit/c61115f0b9639f83b3a8aedae9163e9df394e9d8
   * https://issues.jboss.org/browse/AEROGEAR-670
+* Another snapshot release on friday?
 
 ## Aerogear Forge Plugin
 Brainstorming / What do we want exactly ?
