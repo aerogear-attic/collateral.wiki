@@ -31,6 +31,7 @@ Brainstorming / What do we want exactly ?
   * https://issues.jboss.org/browse/AEROGEAR-478
   * https://issues.jboss.org/browse/AEROGEAR-313
   * https://issues.jboss.org/browse/AEROGEAR-343
+
 ## Misc
 
 * Summit CFP
