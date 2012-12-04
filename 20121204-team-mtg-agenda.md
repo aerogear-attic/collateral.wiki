@@ -2,6 +2,10 @@
 
 Aerogear specific versions
 
+## JavaScript
+
+* SessionLocal - https://github.com/aerogear/aerogear-js/tree/SessionLocal
+
 ## Security
 
 * Tiger team updates
