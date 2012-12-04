@@ -4,6 +4,7 @@ Aerogear specific versions
 
 ## JavaScript
 
+* AutomaGic endpoint configuration - https://gist.github.com/4152306
 * SessionLocal - https://github.com/aerogear/aerogear-js/tree/SessionLocal
 
 ## Security
