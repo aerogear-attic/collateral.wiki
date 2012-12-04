@@ -6,6 +6,7 @@ Aerogear specific versions
 
 * AutomaGic endpoint configuration - https://gist.github.com/4152306
 * SessionLocal - https://github.com/aerogear/aerogear-js/tree/SessionLocal
+* Pipeline cross domain support - https://issues.jboss.org/browse/AEROGEAR-534
 
 ## Security
 
