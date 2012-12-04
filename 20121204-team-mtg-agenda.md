@@ -14,6 +14,13 @@ Aerogear specific versions
 * OTP meeting on objetive-C - Thursday
 * After j1: Move forward with OAuth2 & bug fixes on aerogear-security
 
+## Controller
+
+* AeroGear Controller 1.0.0.M1-20121203-SNAPSHOT was released with CORS support
+* Daniel added some REST love on AG Controller 
+  * https://github.com/aerogear/aerogear-controller/commit/c61115f0b9639f83b3a8aedae9163e9df394e9d8
+  * https://issues.jboss.org/browse/AEROGEAR-670
+
 ## Aerogear Forge Plugin
 Brainstorming / What do we want exactly ?
 ## Misc
