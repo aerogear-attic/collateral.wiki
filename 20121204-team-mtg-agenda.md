@@ -32,6 +32,15 @@ Brainstorming / What do we want exactly ?
   * https://issues.jboss.org/browse/AEROGEAR-313
   * https://issues.jboss.org/browse/AEROGEAR-343
 
+## Android
+* Review and pull in auth2 updates
+  * https://github.com/aerogear/aerogear-android/pull/47
+* API Ergonomics
+  * https://issues.jboss.org/browse/AEROGEAR-630
+* API package cleanup
+  * Sync with Passos
+* JIRA runthrough and cleanup (close old issue, do small tasks etc)
+
 ## Misc
 
 * Summit CFP
