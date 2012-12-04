@@ -3,7 +3,7 @@
 Aerogear specific versions
 
 ## Aerogear Forge Plugin
-Brainstorming / What do we exactly want ?
+Brainstorming / What do we want exactly ?
 ## Misc
 
 Summit CFP
