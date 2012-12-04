@@ -41,7 +41,7 @@ Brainstorming / What do we want exactly ?
 * API package cleanup
   * Sync with Passos
 * JIRA runthrough and cleanup (close old issue, do small tasks etc)
-
+* Lookup Query and Paging
 ## Misc
 
 * Summit CFP
