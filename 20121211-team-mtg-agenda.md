@@ -21,7 +21,6 @@ action: it'll be removed
   action: we'll review the poc/prototype and discuss!
   
 ### Jay's introduction
-- lobotomy
 - f2f planning
 - creepy demos
 - 2.0 planning
