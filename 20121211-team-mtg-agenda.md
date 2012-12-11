@@ -15,3 +15,5 @@
 ###Aerogear-Controller
 * Paging
   * [AEROGEAR-645](https://issues.jboss.org/browse/AEROGEAR-645)
+* Support for primitive types as endpoint method parameters.
+  * should this be supported?
