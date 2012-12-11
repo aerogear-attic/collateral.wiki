@@ -11,3 +11,6 @@
 * Filtering
  * done on Christos' branch
  * We need to see if the ```NSPredicate``` is a good API to be used 
+
+###Aerogear-Controller
+* Paging
