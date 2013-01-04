@@ -1,5 +1,10 @@
 # aerogear team meeting
 
+## 1.0.CR1 release
+
+- targeted deliverables
+- status
+
 ## Controller
 
 - SwitchYard/Camel Integration - https://gist.github.com/4152998
