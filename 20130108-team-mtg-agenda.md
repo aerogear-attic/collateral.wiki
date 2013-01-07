@@ -12,3 +12,8 @@
 ## Security
 
 - Camel only supports Spring Security and Apache Shiro, currently we don't have the same support on PicketLink (http://lists.jboss.org/pipermail/security-dev/2013-January/000642.html)
+
+## JavaScript
+
+- OTP Status (Bruno)
+ - Kris can jump in and help if necessary
