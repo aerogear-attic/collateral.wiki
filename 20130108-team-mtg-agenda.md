@@ -2,6 +2,7 @@
 
 ## 1.0.CR1 release
 
+- JIRA review
 - targeted deliverables
 - status
 
@@ -15,5 +16,6 @@
 
 ## JavaScript
 
-- OTP Status (Bruno)
+- OTP Status (Bruno is not working on it, because he's a slacker)
+ - The JavaScript workflow is completely different from iOS and Android, it must be defined before start the implementation
  - Kris can jump in and help if necessary
