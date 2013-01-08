@@ -30,6 +30,11 @@
  - The JavaScript workflow is completely different from iOS and Android, it must be defined before start the implementation
  - Kris can jump in and help if necessary
 
+## Android 
+ - Add Paging to TODO
+ - Get PR ready for AEROGEAR-xxx (SQL Store)
+
 ## Misc
 
 - Re-schedule meeting (conflicts with JBoss R&D)
+
