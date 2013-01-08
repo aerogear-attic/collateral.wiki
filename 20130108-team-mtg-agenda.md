@@ -29,3 +29,7 @@
 - OTP Status (Bruno is not working on it, because he's a slacker)
  - The JavaScript workflow is completely different from iOS and Android, it must be defined before start the implementation
  - Kris can jump in and help if necessary
+
+## Misc
+
+- Re-schedule meeting (conflicts with JBoss R&D)
