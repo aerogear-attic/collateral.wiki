@@ -2,7 +2,7 @@
 
 ## 1.0.CR1 release
 
-- JIRA review
+- JIRA [review](https://issues.jboss.org/issues/?jql=fixVersion%20%3D%20%221.0.0.CR1%22%20AND%20project%20%3D%20AEROGEAR%20AND%20resolution%20%3D%20Unresolved%20ORDER%20BY%20priority%20DESC)
 - targeted deliverables
 - status
 
