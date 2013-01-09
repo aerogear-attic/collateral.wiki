@@ -1,9 +1,9 @@
 ## 1.0.CR1 release
 
 * [JIRA] (https://issues.jboss.org/issues/?jql=fixVersion%20%3D%20%221.0.0.CR1%22%20AND%20project%20%3D%20AEROGEAR%20AND%20resolution%20%3D%20Unresolved%20ORDER%20BY%20priority%20DESC)
-	* Deadline for review - Thursday end-of-day?
+	* Deadline for review
+        - Thursday end-of-day?
 	* Don't forget to review unassigned issues
-	
 * Targeted deliverables
 * Status
 
@@ -15,10 +15,10 @@
 
 * Collateral docs, project templates, support material, etc will be released following the deliverables (to have actual bits to point to)
 
-	* Actions: 
+	* Actions:
 		- jira (kris)
-    	- Getting started revamp
-    	- Site review
+    	    - Getting started revamp
+    	    - Site review
 		- warn security guys that their release is a blocker to us (qmx)
 
 ## Controller (delayed for the next week, Dan is on NHO)
