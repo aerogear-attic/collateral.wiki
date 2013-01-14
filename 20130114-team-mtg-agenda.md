@@ -12,3 +12,4 @@
 ## AeroGear JS
 - almost ready for CR1, a few JIRAs left
 - Custom download builder is hot! lholmquist++
+ - OpenShift issue?
