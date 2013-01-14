@@ -1,5 +1,6 @@
 ## aerogear-controller
 - paging (server API)
+- SwitchYard/Camel Integration - https://gist.github.com/4152998
 
 ## Paging Client API
 - PageContext? PagedList?
