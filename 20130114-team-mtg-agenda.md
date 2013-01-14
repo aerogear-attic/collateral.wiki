@@ -1,8 +1,13 @@
 ##JIRA
 - Why are there still unassigned issues
 
+## aerogear-security
+- No huge changes, only updates on picketlink IDM
+
 ## aerogear-controller
 - paging (server API)
+- We should spend some time testing it
+- Hold and save it to CR2? https://github.com/aerogear/aerogear-controller/pull/39
 - SwitchYard/Camel Integration - https://gist.github.com/4152998
 
 ## Paging Client API
