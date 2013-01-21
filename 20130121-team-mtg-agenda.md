@@ -3,5 +3,10 @@
 - Updated Comparison Doc
 - Estimates (can we deliver it before friday?)
 
-## M8 Release
+## Security
 
+- I have a dream, that this week we will get PicketLink M2 released
+- I have a dream, that in the next two weeks we will get OAuth2 support (http://lists.jboss.org/pipermail/security-dev/2013-January/000718.html)
+- I have a dream, to start to work on Elliptic Curve with AES-256 support for JS, Android and iOS
+
+## M8 Release
