@@ -6,6 +6,7 @@
 ## Controller
 - Paging implementation
   - Bruno's suggestions [example1](https://github.com/danbev/aerogear-controller/blob/paged-route/src/test/java/org/jboss/aerogear/controller/router/DefaultRouteProcessorTest.java#L678), [example2](https://github.com/danbev/aerogear-controller/blob/paged-route/src/test/java/org/jboss/aerogear/controller/router/DefaultRouteProcessorTest.java#L712)
+- Web Linking support [AEROGEAR-831](https://issues.jboss.org/browse/AEROGEAR-831)
 
 
 ## Security
