@@ -19,4 +19,9 @@
 
 - work for paging has been defined, via [JIRA](https://issues.jboss.org/browse/AEROGEAR-785)
 
+## JS
+
+- paging (Kris mostly head down on this to complete with unit tests and integration tests by Friday)
+- M8 prep
+
 ## M8 Release
