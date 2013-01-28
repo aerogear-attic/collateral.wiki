@@ -12,6 +12,7 @@
 
 ## iOS
 - when it could be released on cocoapods?
+- blog post draft: https://gist.github.com/172d8d2a7f90c6031890
 
 ## JS
 
