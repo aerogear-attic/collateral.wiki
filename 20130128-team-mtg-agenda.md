@@ -17,3 +17,7 @@
 
 
 ## Android
+
+## Misc
+
+- discuss feelings on JJ Abrams directing the new star wars movie
