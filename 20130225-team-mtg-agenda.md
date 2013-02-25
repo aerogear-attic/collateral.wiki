@@ -10,3 +10,5 @@
 - will be LTS
 
 # Scaffolding : addding the security bits to the scaffold process, ideas ?
+
+# Upcoming CR1 release ?
