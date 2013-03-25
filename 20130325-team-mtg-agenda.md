@@ -1,5 +1,4 @@
-AeroGear team meeting - 
-20130325 team mtg agenda
+AeroGear team meeting
 
 # 1.0.0
 
