@@ -13,3 +13,7 @@ AeroGear team meeting
 ## Security
 * Testing and maybe release today?
 * OTP iOS 1.0.0.M1 -> 1.0.0 ?
+
+# 1.x
+## Controller
+* Where are we headed with the AeroGear Controller moving forward?
