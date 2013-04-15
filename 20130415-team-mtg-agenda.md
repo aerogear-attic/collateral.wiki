@@ -11,3 +11,6 @@ Items for this week:
 
 # Nested Resources
 * final decision is to go with enhancing 'read' by adding 'resource' to point to the nested resource (epic ticket for all platforms).
+
+# Release dates
+* https://issues.jboss.org/browse/AEROGEAR
