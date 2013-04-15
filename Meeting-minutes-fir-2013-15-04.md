@@ -1,3 +1,5 @@
+Items for this week:
+
 # Summary of SimplePush (for "browsers")
 * Kris/Matthias give quick update on last weeks chat
  
