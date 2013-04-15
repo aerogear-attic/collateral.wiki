@@ -8,3 +8,6 @@ Items for this week:
 
 # Controller
 * Possible future direction for controller ([gist](https://gist.github.com/danbev/9c267ef80ab766682707)) 
+
+# Nested Resources
+* final decision is to go with enhancing 'read' by adding 'resource' to point to the nested resource (epic ticket for all platforms).
