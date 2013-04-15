@@ -1,0 +1,5 @@
+# Summary of SimplePush (for "browsers")
+* Kris/Matthias give quick update on last weeks chat
+ 
+# PoC: Move to Controller ?
+* Things like IDM etc, would kinda require using "JavaEE" 
