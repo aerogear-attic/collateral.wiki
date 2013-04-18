@@ -5,7 +5,7 @@
 * https://issues.jboss.org/browse/AEROGEAR
 
 # Security
-* Bruno should help Matthias on Unified Push spec and the IDM
+* Bruno should help Matthias on Unified Push spec regarding the IDM
 * Review OAuth2 requirements http://lists.jboss.org/pipermail/security-dev/2013-April/001006.html
 * Start a spec for cryptography usage for iOS and Android
 
