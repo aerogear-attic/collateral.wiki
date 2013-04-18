@@ -24,6 +24,10 @@
 * What's missing to delete todoauth instance?
 * Are we going to replace *Auth-Token* by cookies? Is is still necessary?
 
+# Unified Push
+* SimplePush API (client and server)
+* IDM evaluation going on (See security topic)
+
 # iOS
 
 # JavaScript
