@@ -1,0 +1,31 @@
+# Versioning policy
+* https://github.com/aerogear/aerogear-controller/pull/67
+
+# Release dates
+* https://issues.jboss.org/browse/AEROGEAR
+
+# Security
+* Bruno should help Matthias on Unified Push spec and the IDM
+* Review OAuth2 requirements http://lists.jboss.org/pipermail/security-dev/2013-April/001006.html
+* Start a spec for cryptography usage for iOS and Android
+
+# Controller
+* Support for nested endpoints
+* Multipart support (https://gist.github.com/danbev/fec1fe498cabdf0aef6a)
+
+# Scaffolding
+* Security scaffolding
+
+# Android
+* Multipart support (https://github.com/secondsun/AjugBook)
+* OTP (https://github.com/danielpassos/aerogear-otp-android-demo)
+
+# Examples
+* What's missing to delete todoauth instance?
+* Are we going to replace *Auth-Token* by cookies? Is is still necessary?
+
+# iOS
+
+# JavaScript
+
+# Misc
