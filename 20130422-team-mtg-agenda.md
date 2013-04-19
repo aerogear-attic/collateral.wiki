@@ -11,7 +11,6 @@
 
 # Controller
 * Support for nested endpoints
-* Multipart support (https://gist.github.com/danbev/fec1fe498cabdf0aef6a)
 
 # Scaffolding
 * Security scaffolding
