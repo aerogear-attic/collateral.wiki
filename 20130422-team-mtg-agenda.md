@@ -31,4 +31,8 @@
 
 # JavaScript
 
+# Google Summer of Code
+* We contacted folks that sent mail to Jay; Suggestion: Contact us via email list
+* What's next ?
+
 # Misc
