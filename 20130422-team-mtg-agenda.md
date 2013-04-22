@@ -14,6 +14,10 @@
 
 # Scaffolding
 * Security scaffolding
+** Do you all agreed on my proposal ? (included abstractj's suggestion)
+** OTP Scaffolding : where / when ? 
+** Security scaffolding withoutu the controller : yes / no , how ? 
+
 
 # Android
 * Multipart support (https://github.com/secondsun/AjugBook)
