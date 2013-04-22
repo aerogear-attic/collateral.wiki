@@ -44,3 +44,6 @@
 * What's next ?
 
 # Misc
+* GSoC 2013
+  * Who is interested in mentoring? 
+  * We have to reply people interested on it
