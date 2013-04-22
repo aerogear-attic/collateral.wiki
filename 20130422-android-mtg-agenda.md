@@ -1,3 +1,5 @@
+20130422 android mtg agenda
+
 # Android 1.0.x (bugfixes, tests, etc)
 
 * CookieStore (AEROGEAR-1120)
@@ -31,4 +33,3 @@
     - Passos: We still have a large number of devices 2.3.3. I think we should think about it only when we really need it.
     - Summers: I'm not saying we should drop it when it hits X market share, but it isn't going to be growing and will be collapsing soon.  It is nearly impossible to get a 2.3.3 phone anywhere right now.
     - Passos: +1
-
