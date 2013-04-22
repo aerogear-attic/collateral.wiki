@@ -32,4 +32,3 @@
     - Summers: I'm not saying we should drop it when it hits X market share, but it isn't going to be growing and will be collapsing soon.  It is nearly impossible to get a 2.3.3 phone anywhere right now.
     - Passos: +1
 
-
