@@ -8,6 +8,7 @@
 * Loaders don't seem to be persisting data across activity resets correctly (AEROGEAR-1139)
 * Integration test project and main project in travis (AEROGEAR-1138 / AEROGEAR-1137)
 * Integration server which hosts services (ML)
+* RecordId annotation does not consider superclasses (AEROGEAR-1160)
 
 # Android 1.1
 
