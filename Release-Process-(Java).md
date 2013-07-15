@@ -16,7 +16,7 @@
 
 3. Push the changes performed by maven plugin
 
-        git push *your tag goes here*
+        git push origin *your tag goes here*
         git push origin master
         
 4. Stage on Nexus
