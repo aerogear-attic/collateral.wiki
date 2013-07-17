@@ -10,11 +10,13 @@
 
         mvn release:prepare
 
-2. Run Maven *perform*
+2. Push the tags
+
+3. Run Maven *perform*
 
         MAVEN_OPTS="-DperformRelease=true -Dgpg.useagent=true" mvn release:perform
 
-3. Push the changes performed by maven plugin
+4. Push the changes performed by maven plugin
 
         git push origin *your tag goes here*
         git push origin master
