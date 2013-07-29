@@ -4,6 +4,14 @@
 
 * Have gpg-agent installed, configured and running
 
+## Release snapshots
+
+    mvn gpg:sign-and-deploy-file \
+        -Dfile=target/mycool-artifact-0.x.0-SNAPSHOT.jar \
+        -Durl=https://repository.jboss.org/nexus/content/repositories/snapshots/ \
+        -DpomFile=pom.xml \
+        -DrepositoryId=jboss-snapshots-repository
+
 ## Release process
 
 1. *mvn release:prepare*
