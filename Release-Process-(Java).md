@@ -118,7 +118,7 @@ Close the repository to stage
 
 ![stage](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084553.jpg)
 
-
+Refresh and communicate on the mailing list the repository URL ![url](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_085648.jpg)
 
 
 6. Communicate on the mailing list
