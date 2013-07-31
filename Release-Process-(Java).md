@@ -4,7 +4,81 @@
 
 * Have gpg-agent installed, configured and running
 
+## Environment 
+* Add your gpg secret key id to your global git config : ```git config --global user.signingkey YOURKEYID```
+* Set up the password encryption for Maven, you can follow these instructions :http://maven.apache.org/guides/mini/guide-encryption.html
+
+* Configure the JBoss Nexus repositories in your ```settings.xml``` , these ones should be added
+```
+<profile>
+   <id>jboss-public-repository</id>
+   <repositories>
+      <repository>
+         <id>jboss-public-repository-group</id>
+         <name>JBoss Public Maven Repository Group</name>
+         <url>http://repository.jboss.org/nexus/content/groups/public/</url>
+         <layout>default</layout>
+         <releases>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </releases>
+         <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </snapshots>
+      </repository>
+      <repository>
+         <id>jboss-public-snapshot-repository-group</id>
+         <name>JBoss Public Maven Repository Group</name>
+         <url>https://repository.jboss.org/nexus/content/repositories/snapshots/</url>
+         <layout>default</layout>
+         <releases>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </releases>
+         <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </snapshots>
+      </repository>
+      <repository>
+         <id>jboss-staging-aerogear-repository</id>
+         <name>JBoss Staging repository</name>
+         <url>https://repository.jboss.org/nexus/content/repositories/jboss_releases_staging_profile-1068</url>
+         <layout>default</layout>
+         <releases>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </releases>
+         <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </snapshots>
+      </repository>
+   </repositories>
+   <pluginRepositories>
+      <pluginRepository>
+         <id>jboss-public-repository-group</id>
+         <name>JBoss Public Maven Repository Group</name>
+         <url>http://repository.jboss.org/nexus/content/groups/public/</url>
+         <layout>default</layout>
+         <releases>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </releases>
+         <snapshots>
+            <enabled>true</enabled>
+            <updatePolicy>never</updatePolicy>
+         </snapshots>
+      </pluginRepository>
+   </pluginRepositories>
+</profile>
+```
+
+
+
 ## Release snapshots
+Let's test this set up by releasing a snapshot  :
 
     mvn gpg:sign-and-deploy-file \
         -Dfile=target/mycool-artifact-0.x.0-SNAPSHOT.jar \
@@ -18,8 +92,15 @@
 
         mvn release:prepare
 
-2. Push the tags
+_**NOTE:**_ : When prompted about the label of your tag, please don't use the default, just stick to the version number. For example, for my ```awesome-0.2.jar``` change the tag label to ```0.2```
 
+2. Sign the Git tag : 
+
+* Delete the tag : ```git tag -d 0.2```
+* Recreate the tag signing it : ```git tag -s 0.2.0 -m "blah"```
+* Push the tag
+ The delete and recreate tasks are a workaround of this (bug)[http://jira.codehaus.org/browse/SCM-486]
+ 
 3. Run Maven *perform*
 
         MAVEN_OPTS="-DperformRelease=true -Dgpg.useagent=true" mvn release:perform
