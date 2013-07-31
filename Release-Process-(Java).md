@@ -114,7 +114,7 @@ Go to the staging repository and check if the artifact was corrected uploaded
 
 ![nexus screenshot](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084048.jpg)
 
-Close the repository to stage
+Close the repository to stage ("close" could sound confusing but in fact it means your repository will be staged).
 
 ![stage](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084553.jpg)
 
