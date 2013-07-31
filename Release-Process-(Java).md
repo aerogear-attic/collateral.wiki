@@ -118,7 +118,18 @@ Close the repository to stage ("close" could sound confusing but in fact it mean
 
 ![stage](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084553.jpg)
 
-Refresh and communicate on the mailing list the repository URL ![url](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_085648.jpg)
+Refresh and communicate on the mailing list the repository URL 
+
+Be sure to have git-extras installed, this way you can easily generate a change log by running ```git changelog``` , that will create an history.md file containing your changelog.
+
+In the body of your email make sure to mention :
+* The new version that has been released
+* The staging repo location
+* The changelog
+
+
+
+(http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_085648.jpg)
 
 7. Doing the _real release_
 
