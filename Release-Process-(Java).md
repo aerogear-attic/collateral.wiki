@@ -97,6 +97,7 @@ _**NOTE:**_  When prompted about the label of your tag, please don't use the def
 2. Sign the Git tag : 
    * Delete the tag : ```git tag -d 0.2```
    * Recreate the tag signing it : ```git tag -s 0.2.0 -m "blah"```
+   * Make sure you signed the correct commit ![commit](http://photon.abstractj.org/1._hd2opensourceaerogearagpushaerogearunifiedpushjavaclient_zsh_20130731_084730.jpg)
    * Push the *master* branch and push the tag
 
 The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
@@ -108,5 +109,5 @@ The delete and recreate tasks are a workaround of this [bug](http://jira.codehau
 
         git push origin master   
 5. Stage on Nexus
-![nexus screenshot)[http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg]
+![nexus screenshot](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg)
 6. Communicate on the mailing list
