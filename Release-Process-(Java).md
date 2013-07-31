@@ -99,7 +99,7 @@ _**NOTE:**_ : When prompted about the label of your tag, please don't use the de
 * Delete the tag : ```git tag -d 0.2```
 * Recreate the tag signing it : ```git tag -s 0.2.0 -m "blah"```
 * Push the tag
- The delete and recreate tasks are a workaround of this (bug)[http://jira.codehaus.org/browse/SCM-486]
+ The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486)
  
 3. Run Maven *perform*
 
@@ -107,8 +107,8 @@ _**NOTE:**_ : When prompted about the label of your tag, please don't use the de
 
 4. Push the changes performed by maven plugin
 
-        git push origin *your tag goes here*
         git push origin master
         
 4. Stage on Nexus
+[nexus screenshot)[http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg]
 5. Communicate on the mailing list
