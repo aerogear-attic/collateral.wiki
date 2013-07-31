@@ -110,5 +110,5 @@ _**NOTE:**_ : When prompted about the label of your tag, please don't use the de
         git push origin master
         
 4. Stage on Nexus
-[nexus screenshot)[http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg]
+![nexus screenshot)[http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg]
 5. Communicate on the mailing list
