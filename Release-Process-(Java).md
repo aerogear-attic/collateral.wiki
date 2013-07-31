@@ -109,5 +109,16 @@ The delete and recreate tasks are a workaround of this [bug](http://jira.codehau
 
         git push origin master   
 5. Stage on Nexus
-![nexus screenshot](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130730_125255.jpg)
+
+Go to the staging repository and check if the artifact was corrected uploaded
+
+![nexus screenshot](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084048.jpg)
+
+Close the repository to stage
+
+![stage](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084553.jpg)
+
+
+
+
 6. Communicate on the mailing list
