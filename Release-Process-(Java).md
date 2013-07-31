@@ -97,7 +97,7 @@ _**NOTE:**_  When prompted about the label of your tag, please don't use the def
 2. Sign the Git tag : 
    * Delete the tag : ```git tag -d 0.2```
    * Recreate the tag signing it : ```git tag -s 0.2.0 -m "blah"```
-   * Push the tag
+   * Push the *master* branch and push the tag
 
 The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
 
