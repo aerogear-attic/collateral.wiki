@@ -119,3 +119,9 @@ Close the repository to stage ("close" could sound confusing but in fact it mean
 ![stage](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_084553.jpg)
 
 Refresh and communicate on the mailing list the repository URL ![url](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_085648.jpg)
+
+7. Doing the _real release_
+
+After 72 hours, if no feedback is provided (lazy consensus). The artifact will be literary released. To do that just push this button : 
+
+![release](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_090116.jpg)
