@@ -96,7 +96,7 @@ Let's test this set up by releasing a snapshot  :
 _**NOTE:**_  When prompted about the label of your tag, please don't use the default, just stick to the version number. For example, for my ```awesome-0.2.jar``` change the tag label to ```0.2```
 2. Sign the Git tag : 
    * Delete the tag : ```git tag -d 0.2```
-   * Recreate the tag signing it : ```git tag -s 0.2.0 -m "blah"```
+   * Recreate the tag signing it : ```git tag -s 0.2.0 <commit_SHA_of_the_prepare_release> -m "blah"```
    * Make sure you signed the correct commit ![commit](http://photon.abstractj.org/1._hd2opensourceaerogearagpushaerogearunifiedpushjavaclient_zsh_20130731_084730.jpg)
    * Push the *master* branch and push the tag
 
