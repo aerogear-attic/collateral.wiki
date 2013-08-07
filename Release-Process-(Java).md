@@ -83,10 +83,14 @@
 Let's test this set up by releasing a snapshot  :
 
     mvn gpg:sign-and-deploy-file \
-        -Dfile=target/mycool-artifact-0.x.0-SNAPSHOT.jar \
+        -Dfile=target/my-artifact-to-be-released-x.y.z-SNAPSHOT.jar \
         -Durl=https://repository.jboss.org/nexus/content/repositories/snapshots/ \
         -DpomFile=pom.xml \
         -DrepositoryId=jboss-snapshots-repository
+
+This tests two things:
+* upload to the nexus repository works
+* your GPG settings are working and you are able to sign the artifacts
 
 ## Release process
 
