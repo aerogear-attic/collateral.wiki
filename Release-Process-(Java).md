@@ -124,6 +124,7 @@ Above the default is ```unified-push-java-client-0.2.1``` but just stick with th
    * If all went OK, push the tag
 
 **Note:** The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
+
 **Note 2:** You don't need to push the changes on master, only the tag. (already tested)
 
 3. Run Maven *perform*
