@@ -97,14 +97,33 @@ This tests two things:
 1. *mvn release:prepare*
 
         mvn release:prepare
-_**NOTE:**_  When prompted about the label of your tag, please don't use the default, just stick to the version number. For example, for my ```awesome-0.2.jar``` change the tag label to ```0.2```
-2. Sign the Git tag : 
-   * Delete the tag : ```git tag -d 0.2```
-   * Recreate the tag signing it : ```git tag -s 0.2.0 <commit_SHA_of_the_prepare_release> -m "blah"```
-   * Make sure you signed the correct commit ![commit](http://photon.abstractj.org/1._hd2opensourceaerogearagpushaerogearunifiedpushjavaclient_zsh_20130731_084730.jpg)
-   * Push the *master* branch and push the tag
+_**NOTE:**_  When prompted about the label of your tag, please don't use the default, just stick to the version number. For instance:
 
-The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
+        What is SCM release tag or label for "unified-push-java-client"? (org.jboss.aerogear.unifiedpush:unified-push-java-client) unified-push-java-client-0.2.1:
+
+
+Above the default is ```unified-push-java-client-0.2.1``` but just stick with the version number on our tags, like ```0.2.1```
+
+2. Sign the Git tag : 
+   * Delete the tag : ```git tag -d x.y.z```
+   * Recreate the tag signing it : ```git tag -s 0.2.0 <commit_SHA_of_the_prepare_release> -m "signed MY ARTIFACT x.y.z tag"```
+   * Make sure you signed the correct commit ![commit](http://photon.abstractj.org/1._hd2opensourceaerogearagpushaerogearunifiedpushjavaclient_zsh_20130731_084730.jpg)
+
+   * Verify that you really singed the tag, by executing ```git tag -v x.y.z```. The output should be similar to:
+
+        object ac05cd2a4ed8b6ef354acdf17fff321f33548997
+        type commit
+        tag 0.2.1
+        tagger Matthias Wessendorf <matzew@apache.org> 1375864277 +0200
+
+        signed unified push java client 0.2.1 tag
+        gpg: Signature made Wed Aug  7 10:31:17 2013 CEST using DSA key ID 1CE17EDC
+        gpg: Good signature from "Matthias Wessendorf <matzew@apache.org>"
+
+
+   * If all went OK, push the tag
+
+**Note:** The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
 
 3. Run Maven *perform*
 
