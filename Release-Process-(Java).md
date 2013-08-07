@@ -106,7 +106,7 @@ Above the default is ```unified-push-java-client-0.2.1``` but just stick with th
 
 2. Sign the Git tag : 
    * Delete the tag : ```git tag -d x.y.z```
-   * Recreate the tag signing it : ```git tag -s 0.2.0 <commit_SHA_of_the_prepare_release> -m "signed MY ARTIFACT x.y.z tag"```
+   * Recreate the tag signing it : ```git tag -s x.y.z <commit_SHA_of_the_prepare_release> -m "signed MY ARTIFACT x.y.z tag"```
    * Make sure you signed the correct commit ![commit](http://photon.abstractj.org/1._hd2opensourceaerogearagpushaerogearunifiedpushjavaclient_zsh_20130731_084730.jpg)
 
    * Verify that you really singed the tag, by executing ```git tag -v x.y.z```. The output should be similar to:
