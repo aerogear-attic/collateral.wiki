@@ -1,3 +1,5 @@
+Reference: http://semver.org/
+
 ## Java Projects
 
 1. 0.1.0-SNAPSHOT my awesome release but I want to ruin your life
