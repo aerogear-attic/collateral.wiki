@@ -27,8 +27,11 @@ I'm using `gnupg` 2 on this tutorial, but everything applies to v1 too, being th
 Okay, now that you have your keys,let's try to sign and to decrypt a file.
 
 1.Choose or create a test file that we will sign, for instance ```foo.txt```
-1.Encrypt your file ```gpg --encrypt --recipient 'Your Name' foo.txt```
-1.Decrypt your file ```gpg --output foo.txt --decrypt foo.txt.gpg```
+
+2.Encrypt your file ```gpg --encrypt --recipient 'Your Name' foo.txt```
+
+3.Decrypt your file ```gpg --output foo.txt --decrypt foo.txt.gpg```
+
 
 ### Testing the gpg agent
 
