@@ -28,7 +28,7 @@ Once this done, the ``` dist ``` folder needs to be copied into the ``` webapp `
 ## Using the Grunt Task
 
 As you can see, there are quite a lot of manual steps to perform a release. Therefore, a new Grunt task has been introduced : ``` release ```.
-By typing ``` grunt release ``` all the steps described above will be done automatically for you, except pushing your changes to the remotes.
+By typing ``` grunt release ``` all the steps described above will be done automatically for you, except pushing your changes to the remotes and open the Pull Request.
 A prompt will be displayed for the tag and the next version, using the default computed for you should be okay in the most cases.
 
 Please be sure to have a local Unified Push Server Repository in a clean state.
