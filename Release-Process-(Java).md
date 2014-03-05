@@ -86,12 +86,13 @@ Let's test this set up by releasing a snapshot  :
         -Dfile=target/my-artifact-to-be-released-x.y.z-SNAPSHOT.jar \
         -Durl=https://repository.jboss.org/nexus/content/repositories/snapshots/ \
         -DpomFile=pom.xml \
-        -DrepositoryId=jboss-snapshots-repository
+        -DrepositoryId=jboss-public-snapshots-repository
 
 This tests two things:
 * upload to the nexus repository works
-* your GPG settings are working and you are able to sign the artifacts
+* your GPG settings are working and you are able to sign the artifacts  
 
+You can delete the uploaded artifacts if you do not want to make them publicly available. Log into [Nexus](https://repository.jboss.org/nexus) and click on "Repositories" and then choose "JBoss Snapshots" in the list of repositories listed. You can then drill down to the package structure to the artifact you want to delete.
 ## Release process
 
 1. *mvn release:prepare*
