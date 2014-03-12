@@ -97,13 +97,10 @@ You can delete the uploaded artifacts if you do not want to make them publicly a
 
 1. *mvn release:prepare*
 
-        mvn release:prepare
-_**NOTE:**_  When prompted about the label of your tag, please don't use the default, just stick to the version number. For instance:
+        mvn release:prepare -Dtag=tag
+_**NOTE:**_  The tag should only be the version number.  
+If you have a multi-module project can use ```-DautoVersionSubmodules=true```
 
-        What is SCM release tag or label for "unified-push-java-client"? (org.jboss.aerogear.unifiedpush:unified-push-java-client) unified-push-java-client-0.2.1:
-
-
-Above the default is ```unified-push-java-client-0.2.1``` but just stick with the version number on our tags, like ```0.2.1```
 
 2. Sign the Git tag : 
    * Delete the tag : ```git tag -d x.y.z```
