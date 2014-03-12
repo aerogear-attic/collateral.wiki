@@ -131,6 +131,8 @@ If you have a multi-module project can use ```-DautoVersionSubmodules=true```
 4. Push the changes performed by maven plugin
 
         git push origin master   
+**Note 2:** You only want to do this once your staging time has ended and tests have been successful.
+
 5. Stage on Nexus
 
 Go to the staging repository and check if the artifact was corrected uploaded
