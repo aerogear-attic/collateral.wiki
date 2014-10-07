@@ -6,7 +6,7 @@
 
 ### Preparation
 
-Once the code is ready to be released, create a _branch_ that indicates the version, e.g. ```0.5.0-release``` and send a heads-up (or vote) email to the mailing list asking to test the bits before we do release.
+Once the code is ready to be released, create a _branch_ that indicates the version, e.g. ```0.5.0-release``` (if no work, PR need to be merge in master we can stick to master branch) and send a heads-up (or vote) email to the mailing list asking to test the bits before we do release.
 
 The email should contain a list of the fixes that went in (e.g. ```git changelog``` or _JIRAs_ solved in the release)
 
@@ -48,3 +48,10 @@ After a successful vote, it's time to get the bits out:
 http://cocoapods.org/?q=aerogear
 
 5. Update Podfile of all relevant demos that use the library with the correct version
+
+## Release process  for 2.0 without cocoapods
+
+Remove the steps with cocoapods, for now no binary/src distribution.
+Tagging is releasing.
+NOTE: we're looking at improving it for next releases
+
