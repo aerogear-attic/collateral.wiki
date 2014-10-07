@@ -41,6 +41,10 @@ After a successful vote, it's time to get the bits out:
 
 4. *pod trunk push*
 
-* This will push the podspec on the Cocoapods repo making it available for use. If all went OK, do the announcement email that there is a new release available
+```pod trunk push AeroGear.podspec```
+
+* This will push the podspec on the Cocoapods repo making it available for use. If all went OK, do the announcement email that there is a new release available. Go and check:
+
+http://cocoapods.org/?q=aerogear
 
 5. Update Podfile of all relevant demos that use the library with the correct version
