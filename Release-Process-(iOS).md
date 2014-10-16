@@ -20,7 +20,7 @@ After a successful vote, it's time to get the bits out:
 
         s.version      = "x.y.z"
         s.source       = { :git => '<github lib url>', :tag => 'x.y.z' }
-2. *git tag -s x.y.z <commit_SHA_of_the_last_relevant_commit_to_be_in_the_release> -m "signed MY ARTIFACT x.y.z tag"*
+2. *git tag -s x.y.z <commit_SHA_of_the_last_relevant_commit_to_be_in_the_release> -m "AeroGear iOS x.y.z release"*
 
       
 * Verify that you really singed the tag, by executing ```git tag -v x.y.z```. The output should be similar to:
@@ -54,4 +54,3 @@ http://cocoapods.org/?q=aerogear
 Remove the steps with cocoapods, for now no binary/src distribution.
 Tagging is releasing.
 NOTE: we're looking at improving it for next releases
-
