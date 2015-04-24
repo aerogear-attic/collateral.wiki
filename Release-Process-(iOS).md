@@ -22,6 +22,9 @@ After a successful vote, it's time to get the bits out:
         s.source       = { :git => '<github lib url>', :tag => 'x.y.z' }
 * *git tag -s x.y.z <commit_SHA_of_the_last_relevant_commit_to_be_in_the_release> -m "AeroGear iOS x.y.z release"*
 
+For tag names: if the Pod comes with 2 versions (ObjC and Swift) we use the convention ```x.y.z-swift``` for the Swift pod and ```x.y.z``` for the ObjC pod.
+
+If the pod is only Swift or ObjC the tag name is ```x.y.z```.
       
 Verify that you really singed the tag, by executing ```git tag -v x.y.z```. The output should be similar to:
 
@@ -37,7 +40,7 @@ Verify that you really singed the tag, by executing ```git tag -v x.y.z```. The 
 
 * *git push origin x.y.z*
 
-If all went OK, push the tag and delete the "release branch" (if one was created) that was used for testing
+If all went OK, push the tag and delete the "release branch" (if one was created) that was used for testing.
 
 * *pod trunk push*
 
