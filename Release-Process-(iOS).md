@@ -37,7 +37,7 @@ After a successful vote, it's time to get the bits out:
 
 3. *git push origin x.y.z*
 
-* If all went OK, push the tag and delete the "release branch" that was used for testing
+* If all went OK, push the tag and delete the "release branch" (if one was created) that was used for testing
 
 4. *pod trunk push*
 
@@ -49,8 +49,4 @@ http://cocoapods.org/?q=aerogear
 
 5. Update Podfile of all relevant demos that use the library with the correct version
 
-## Release process  for 2.0 without cocoapods
 
-Remove the steps with cocoapods, for now no binary/src distribution.
-Tagging is releasing.
-NOTE: we're looking at improving it for next releases
