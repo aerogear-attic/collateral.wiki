@@ -36,7 +36,7 @@ After a successful vote, it's time to get the bits out
 
 4. Publish to plugin.cordova.io
  ```
- plugman publish .
+ npm publish .
  ```
 5. Do the announcement email that there is a new release available
 6. Update the download link on the site
