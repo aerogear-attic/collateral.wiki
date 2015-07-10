@@ -16,7 +16,7 @@ After 72 hours, if no feedback is provided (lazy consensus), we can perform the 
 
 After a successful vote, it's time to get the bits out
 
-1. Update plugin.xml version to the new version
+1. Update plugin.xml and package.json version to the new version
 
 2. *git tag -s x.y.z <commit_SHA_of_the_last_relevant_commit_to_be_in_the_release> -m "signed MY ARTIFACT x.y.z tag"*
 
