@@ -59,12 +59,11 @@ If all went OK, push the tag and delete the "release branch" (if one was created
 
 * *pod trunk push*
 
-```pod trunk push AeroGear.podspec```
+```pod trunk push AeroGearHttp.podspec --allow-warnings``
 
 This will push the podspec on the Cocoapods repo making it available for use. If all went OK, do the announcement email that there is a new release available. Go and check:
 
 http://cocoapods.org/?q=aerogear
 
 * Update Podfile of all relevant demos that use the library with the correct version
-
 
