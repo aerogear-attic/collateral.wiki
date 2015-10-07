@@ -20,6 +20,13 @@ After a successful vote, it's time to get the bits out:
 
         s.version      = "x.y.z"
         s.source       = { :git => '<github lib url>', :tag => 'x.y.z' }
+
+**Note: ** To suppport iOS7 in dev mode (only in master branch) in the podspec, platform is set to iOS7, update this value as: 
+
+        s.platform     = :ios, 8.0
+
+After doing the release set back to value to iOS7. As a result iOS7 is supported on latest pod fetch from github master but is not supported on cocoapods central repo (validation does not allowed iOS7 for dynamic framework). 
+
 * *git tag -s x.y.z <commit_SHA_of_the_last_relevant_commit_to_be_in_the_release> -m "AeroGear iOS x.y.z release"*
 
 For tag names: if the Pod comes with 2 versions (ObjC and Swift) we use the convention ```x.y.z-swift``` for the Swift pod and ```x.y.z``` for the ObjC pod.
@@ -59,11 +66,12 @@ If all went OK, push the tag and delete the "release branch" (if one was created
 
 * *pod trunk push*
 
-```pod trunk push AeroGearHttp.podspec --allow-warnings``
+```pod trunk push AeroGearHttp.podspec --allow-warnings```
 
 This will push the podspec on the Cocoapods repo making it available for use. If all went OK, do the announcement email that there is a new release available. Go and check:
 
 http://cocoapods.org/?q=aerogear
 
-* Update Podfile of all relevant demos that use the library with the correct version
+* For Swift framework on iOS7 min target, put back iOS7 in podspec file.
 
+* (Optional) Update Podfile of all relevant demos that use the library with the correct version
