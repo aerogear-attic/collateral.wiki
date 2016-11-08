@@ -120,7 +120,8 @@ If you have a multi-module project can use ```-DautoVersionSubmodules=true```
 
 
    * If all went OK, push the tag
-
+      git push origin 0.2.21   
+where 0.2.21 is the release tag.
 **Note:** The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
 
 **Note 2:** You don't need to push the changes on master, only the tag. (already tested)
