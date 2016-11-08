@@ -120,7 +120,11 @@ If you have a multi-module project can use ```-DautoVersionSubmodules=true```
 
 
    * If all went OK, push the tag
-      git push origin 0.2.21   
+
+```
+git push origin 0.2.21   
+```
+
 where 0.2.21 is the release tag.
 **Note:** The delete and recreate tasks are a workaround of this [bug](http://jira.codehaus.org/browse/SCM-486) .
 
@@ -162,3 +166,5 @@ In the body of your email make sure to mention :
 After 72 hours, if no feedback is provided (lazy consensus). The artifact will be literary released. To do that just push this button : 
 
 ![release](http://photon.abstractj.org/Sonatype_Nexus_Professional_20130731_090116.jpg)
+
+For nexus to synchronize with maven central repo it can takes up to 2 days. Search for [your release in maven central](http://search.maven.org/#search|ga|1|aerogear-parent).
