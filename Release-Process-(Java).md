@@ -4,6 +4,14 @@
 
 * Have gpg-agent installed, configured and running. One way to be sure to check if your gpg agent is running correctly is to encrypt and decrypt a file, using the ```gpg``` tool, don't forget to pass the ```--use-agent``` option, you should be prompted with a dialog (depending on your OS asking for your pass phrase). Now try to decrypt again, you hsould not be asked again for your pass phrase : your agent is working.
 
+```
+gpg --output doc.gpg --encrypt --recipient corinnekrych@gmail.com doc.txt
+gpg --output doc2.txt --decrypt doc.gpg 
+```
+where doc.txt == doc2.txt 
+
+File content should be the same.
+
 * Have a JBoss Nexus account.
 
 ## Environment 
@@ -77,7 +85,9 @@
 </profile>
 ```
 
-
+* Encrypt your passwords:
+- create a new master password following the steps in [How to create a masterpassword](http://maven.apache.org/guides/mini/guide-encryption.html#How_to_create_a_master_password)
+- encrypt your Nexus password (Note: this is the same login/password used for JIRA) following [How to encrypt server passwords](http://maven.apache.org/guides/mini/guide-encryption.html#How_to_encrypt_server_passwords)
 
 ## Release snapshots
 Let's test this set up by releasing a snapshot  :
