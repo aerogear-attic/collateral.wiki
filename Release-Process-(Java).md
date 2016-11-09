@@ -14,7 +14,7 @@ File content should be the same.
 
 * Have a [JBoss Nexus](https://repository.jboss.org/nexus/#welcome) account (the same as your JBoss JIRA account).
 
-## Environment 
+## Setup 
 * Add your gpg secret key id to your global git config : ```git config --global user.signingkey YOURKEYID```
 * Set up the password encryption for Maven, you can follow these instructions : http://maven.apache.org/guides/mini/guide-encryption.html , make sure to use your JBoss Nexus credentials for these steps.
 
@@ -89,7 +89,8 @@ File content should be the same.
 - create a new master password following the steps in [How to create a masterpassword](http://maven.apache.org/guides/mini/guide-encryption.html#How_to_create_a_master_password)
 - encrypt your Nexus password (Note: this is the same login/password used for JIRA) following [How to encrypt server passwords](http://maven.apache.org/guides/mini/guide-encryption.html#How_to_encrypt_server_passwords)
 
-## Release snapshots
+## (optional) Release snapshots
+You can skip with step.
 Let's test this set up by releasing a snapshot  :
 
     mvn gpg:sign-and-deploy-file \
@@ -108,8 +109,10 @@ You can delete the uploaded artifacts if you do not want to make them publicly a
 1. *mvn release:prepare*
 
         mvn release:prepare -Dtag=tag
-_**NOTE:**_  The tag should only be the version number.  
+_**NOTE:**_  The tag should only be the version number like mvn release:prepare -Dtag=0.2.21
 If you have a multi-module project can use ```-DautoVersionSubmodules=true```
+
+The release plugin does lots of thing for you like bumping to the next snapshot version and checking files, you can do a `git status` and check the differences. 
 
 
 2. Sign the Git tag : 
@@ -130,6 +133,7 @@ If you have a multi-module project can use ```-DautoVersionSubmodules=true```
 
 
    * If all went OK, push the tag
+   * (Optional) Go to your github profile page and add or make sure you GPG public key is added. Going to [release tab](https://github.com/aerogear/aerogear-parent/releases/tag/0.2.21) you will show a `Verified` label.
 
 ```
 git push origin 0.2.21   
