@@ -12,7 +12,7 @@ where doc.txt == doc2.txt
 
 File content should be the same.
 
-* Have a JBoss Nexus account.
+* Have a [JBoss Nexus](https://repository.jboss.org/nexus/#welcome) account (the same as your JBoss JIRA account).
 
 ## Environment 
 * Add your gpg secret key id to your global git config : ```git config --global user.signingkey YOURKEYID```
